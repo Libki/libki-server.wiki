@@ -176,4 +176,3 @@ I can confirm multiple instances of Libki can be run on the same server, however
 
 *By Christopher Vella*
 *Commissioned by "Calyx":http://www.calyx.net.au*
-!http://www.calyx.net.au/media/calyx-logo-opac.png(Calyx Logo)!
