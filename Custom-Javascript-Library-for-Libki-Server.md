@@ -8,11 +8,14 @@ $(document).ready(function() {
 ```
 
 ## Hide reservations tab
+```javascript
 $(document).ready(function() {
     $("#reservations-tab").hide();
 });
+```
 
 ## Show a given username only one location's clients when logged in
+```javascript
 $(document).ready(function() {
     $('#client-table').on('init.dt', function() {
         const mapping = {
@@ -43,3 +46,4 @@ $(document).ready(function() {
         }
     });
 });
+```
