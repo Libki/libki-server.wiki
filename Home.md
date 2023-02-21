@@ -4,4 +4,4 @@ Welcome to the Libki server wiki!
 
 [[Libki Server Performance Configuration|Libki-server-performance-configuration]]
 
-[[Libki Custom Javascript Library|libki-custom-javascript]]
+[[Libki Custom Javascript Library|Custom-Javascript-Library-for-Libki-Server]]
