@@ -62,3 +62,12 @@ $(document).ready(function() {
     });
 });
 ```
+
+## Change background color for offline computers
+```javascript
+$(document).ready(function() {
+    $('#client-table').on('draw.dt', function() {
+        $('td:contains(Offline)').parent().css('background-color', 'red');
+    });
+});
+```
