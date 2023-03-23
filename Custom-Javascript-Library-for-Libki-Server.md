@@ -63,7 +63,7 @@ $(document).ready(function() {
 });
 ```
 
-## Change background color for offline computers
+## Change background color for offline computers row in clients table
 ```javascript
 $(document).ready(function() {
     $('#client-table').on('draw.dt', function() {
